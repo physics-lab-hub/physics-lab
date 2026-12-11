@@ -1,0 +1,17 @@
+{
+  "name": "physics-lab-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "منصة مذاكرة: تسجيل مجاني، كورسات، كويزات، وتقدم لكل مستخدم",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "pg-mem": "^3.0.14"
+  }
+}
